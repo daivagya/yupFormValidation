@@ -63,13 +63,14 @@ const App = () => {
       .max(100),
 
     password: yup
-      .string()
+      .string() 
       .required("Required")
       .min(8)
       .matches(
         /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*])/,
         "Password must contain at least one lowercase letter, one uppercase letter, one number, and one special character"
       ),
+      
     confirmPassword: yup
       .string()
       .oneOf([yup.ref("password")]).required("Confirm your password"),
