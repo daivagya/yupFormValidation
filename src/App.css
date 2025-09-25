@@ -1,0 +1,28 @@
+form{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  background-color: #eee3e3;
+  width: fit-content;
+  padding: 20px;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-inline:auto;
+}
+
+form input{
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+form button{
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  background-color: black;
+  color: white;
+}
